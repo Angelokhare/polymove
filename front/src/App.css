@@ -1,0 +1,43 @@
+#root {
+  margin: 0 auto;
+  width: 100%; /* ← ADD THIS */
+  min-height: 100vh; /* ← ADD THIS */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  width: 100%; /* ← ADD THIS */
+}
+
+.main-loading-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #351e54;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  z-index: 9999;
+}
+
+@keyframes zoomPulse {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.loading-gif {
+  width: 100px;
+  height: 100px;
+  min-width: 5vw;
+  min-height: 5vw;
+  animation: zoomPulse 0.5s ease-in-out infinite;
+}

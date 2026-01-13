@@ -1,0 +1,688 @@
+[
+  [
+    {
+      "comment": "Vegas has been showing weak results this season, and they probably won't be able to move up the standings next year!",
+      "market": "Will the Las Vegas Raiders win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1104533333,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Comment indicates a negative sentiment towards the Las Vegas Raiders' chances of winning the Super Bowl due to their current weak performance and inability to move up in the standings. The user's profile position is 'No' and they hold a significant number of shares (Tier 5), reinforcing their NO position. Engagement is low (0 likes, 0 replies).",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    }
+  ],
+  [
+    {
+      "comment": "Arizona doesn't have the best statistics in this cup, so there's little hope of winning.",
+      "market": "Will the Arizona Cardinals win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 0,
+      "grade": 4,
+      "score_valid": true,
+      "reason": "Comment expresses a negative sentiment towards the Arizona Cardinals' chances of winning, citing their statistics. The reasoning is somewhat vague ('little hope'). The user has no declared shares and no profile position, limiting the confidence in their assessment. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.55
+    }
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+    {
+      "comment": "GO PACK GO",
+      "market": "Will the Green Bay Packers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 0,
+      "grade": 3,
+      "score_valid": true,
+      "reason": "Comment is a simple cheer for the Green Bay Packers. While it indicates a 'YES' position, it lacks any reasoning or justification. The user has no declared shares and no profile position. Engagement is low. The grade is low due to lack of detail.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.40
+    }
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+    {
+      "comment": "Rams will win the Superbowl Stafford is unstoppable and the defense is too good.",
+      "market": "Will the Los Angeles Rams win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 29113930000,
+      "grade": 9,
+      "score_valid": true,
+      "reason": "Comment clearly states a 'YES' position for the Rams, providing specific reasoning (Stafford's performance, defense). The user has extremely high shares (Tier 5), which strongly supports their conviction. Engagement is low, but the detail and share amount heavily influence the high grade.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    }
+  ],
+  [
+    {
+      "comment": "rams house",
+      "market": "Will the Los Angeles Rams win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 0,
+      "grade": 3,
+      "score_valid": true,
+      "reason": "Comment is a simple, enthusiastic statement supporting the Rams. It indicates a 'YES' position but lacks any reasoning. User has no declared shares and no profile position. Engagement is low. Grade is low due to lack of substance.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.40
+    }
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+    {
+      "comment": "It can be sold normally; it's probably just an occasional problem.",
+      "market": "Super Bowl 2026 cancelled?",
+      "position": "YES",
+      "shares_detected": 23296500,
+      "grade": 5,
+      "score_valid": true,
+      "reason": "The comment is somewhat ambiguous, but the phrase 'occasional problem' implies a belief that the event will not be cancelled. Combined with the user's 'No' profile position and a moderate amount of shares (Tier 3), it leans towards a 'YES' for the market 'Super Bowl 2026 cancelled?'. The reasoning is weak and the sentiment is indirect. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.60
+    }
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+    {
+      "comment": "Many fans believe that the champion will be the team that outscores their opposition in the Super Bowl",
+      "market": "Will the Kansas City Chiefs win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 15589551925,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "The comment is a general statement about how champions are determined (outscoring opposition), which implicitly supports teams known for scoring, potentially including the Chiefs. The user has a very high number of shares (Tier 5), indicating strong conviction. However, the comment is not explicitly about the Chiefs winning and lacks direct reasoning for them. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.75
+    }
+  ],
+  [
+    {
+      "comment": "Many fans believe the 2026 Super Bowl champion will emerge from a team that pairs a resilient defense with a disciplined, mistake free offense.",
+      "market": "Will the Kansas City Chiefs win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 5,
+      "score_valid": true,
+      "reason": "The comment describes a balanced team profile, which doesn't directly favor the Chiefs if they are perceived as lacking in one of these areas. Combined with the moderate shares (Tier 2) and the sentiment that this description doesn't fit the Chiefs, it implies a 'NO' for them. The reasoning is indirect and relies on assumptions about the Chiefs. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.60
+    }
+  ],
+  [
+    {
+      "comment": "What did I say",
+      "market": "Will the San Francisco 49ers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2093579647,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "This comment implies the user previously made a correct prediction. Given the high shares (Tier 5), it suggests confidence in a 'YES' position for a market they are referencing. Without knowing the context of 'What did I say', it's assumed to be related to a market where they are bullish. The specific market is inferred as the 49ers due to their presence. However, the reasoning is implicit and relies on external context.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.70
+    }
+  ],
+  [],
+  [],
+  [
+    {
+      "comment": "lfg",
+      "market": "Will the Baltimore Ravens win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 20150000,
+      "grade": 3,
+      "score_valid": true,
+      "reason": "Comment is a general hype term ('lfg'). Combined with the user's profile position being 'No' and moderate shares (Tier 3), it suggests a negative sentiment towards the Ravens. However, the comment itself provides no reasoning. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.45
+    }
+  ],
+  [],
+  [],
+  [
+    {
+      "comment": "Buffalo No 100% Trust me",
+      "market": "Will the Buffalo Bills win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 0,
+      "grade": 5,
+      "score_valid": true,
+      "reason": "Comment directly states a 'NO' position for the Buffalo Bills with high confidence ('100% Trust me'). However, there is no reasoning provided, and the user has no declared shares or profile position. Engagement is low. The grade reflects the clear sentiment but lack of detail.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.60
+    }
+  ],
+  [
+    {
+      "comment": "preach brother",
+      "market": "Will the Philadelphia Eagles win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "This comment is in agreement with a previous sentiment (implied 'YES' for Eagles due to the large number of shares). The high share count (Tier 5) strongly supports conviction. However, the comment itself provides no reasoning. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.70
+    }
+  ],
+  [
+    {
+      "comment": "Seattle should be #1 you fools!",
+      "market": "Will the Seattle Seahawks win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 17290921932,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "Comment strongly advocates for the Seattle Seahawks ('should be #1'). The user has extremely high shares (Tier 5), indicating significant conviction. The reasoning is implied by placing them at #1. Engagement is low. The high shares and strong sentiment contribute to a high grade.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.90
+    }
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Kansas City Chiefs win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 4,
+      "score_valid": true,
+      "reason": "The comment expresses uncertainty and the difficulty of predicting the winner, suggesting it feels like a 'shot in the dark'. This implies a general skepticism towards any single team's guaranteed victory, and in the context of the Chiefs (with their associated shares), it suggests a 'NO' or at least a lack of strong conviction for them. The reasoning is about the general difficulty of prediction. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.50
+    }
+  ],
+  [
+    {
+      "comment": "Patriots should be at 10%",
+      "market": "Will the New England Patriots win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 2093579647,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "The comment suggests the Patriots' odds should be low (10%), implying a 'NO' position. The user has very high shares (Tier 5), indicating strong conviction in their assessment. The reasoning is a numerical assessment of their chances, though not deeply detailed. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.80
+    }
+  ],
+  [],
+  [
+    {
+      "comment": "Ravens will make a comeback",
+      "market": "Will the Baltimore Ravens win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 6930207627,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "Comment clearly states a 'YES' position for the Ravens, indicating a belief in their ability to 'make a comeback'. The user has a very high number of shares (Tier 5), supporting their confidence. The reasoning is the expectation of a comeback. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.90
+    }
+  ],
+  [],
+  [
+    {
+      "comment": "come on miami lets do a miracle ))",
+      "market": "Will the Miami Dolphins win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 500000000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "Comment expresses a hopeful 'YES' position for Miami, using the term 'miracle' which implies an underdog status but still a belief in their potential to win. The user has a high number of shares (Tier 4). Engagement is low. The grade reflects the expressed hope and significant shares.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.75
+    }
+  ],
+  [
+    {
+      "comment": "Anyone betting KC is torching $. -GCR",
+      "market": "Will the Kansas City Chiefs win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 20557294190,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Comment implies that betting on Kansas City (KC) is a losing proposition ('torching $'). This indicates a 'NO' position. The user has extreme shares (Tier 5), showing high conviction. The reasoning is that betting on KC is financially detrimental. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    }
+  ],
+  [],
+  [
+    {
+      "comment": "Kansas City Chiefs clinch back-to-back Super Bowl titles in 2026, with Mahomes carving up the Eagles defense for 380 yards and four touchdowns in a 38-31 thriller.",
+      "market": "Will the Kansas City Chiefs win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 4,
+      "score_valid": true,
+      "reason": "The comment describes a hypothetical scenario for the Chiefs winning but ends with a scoreline that implies they lose to the Eagles (38-31). This creates ambiguity, but the detailed description of an Eagles victory leans towards a 'NO' for the Chiefs. The reasoning is based on a detailed prediction that doesn't favor the Chiefs winning the Super Bowl. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.50
+    }
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+    {
+      "comment": "Minesota go go go",
+      "market": "Will the Minnesota Vikings win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 125000000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "Comment is a direct cheer for Minnesota, indicating a 'YES' position. The user has a very high number of shares (Tier 4), showing conviction. However, the reasoning is simply a cheer. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.75
+    }
+  ],
+  [
+    {
+      "comment": "for example???",
+      "market": "Will the Chicago Bears win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 222868333,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "This comment appears to be a challenge to a previous statement or belief, possibly implying doubt about the Bears' chances. Coupled with the user's high shares (Tier 4) and profile position being 'No', it suggests a 'NO' stance on the Bears. The reasoning is implied as a question challenging a positive outlook. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.70
+    }
+  ],
+  [],
+  [
+    {
+      "comment": "very impressive shares",
+      "market": "Will the Chicago Bears win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 222868333,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "This comment refers to 'impressive shares' which, combined with the user's profile position being 'No' and their substantial share count (Tier 4), implies a 'NO' sentiment towards the Chicago Bears. The reasoning is implied by the context of impressive shares coupled with a 'No' stance. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.70
+    }
+  ],
+  [
+    {
+      "comment": "chicago will loooooose",
+      "market": "Will the Chicago Bears win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 7806666,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "Comment explicitly states a 'NO' position for Chicago. The user has a moderate amount of shares (Tier 2). The reasoning is direct and clear. Engagement is low. The grade reflects clear negative sentiment.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.70
+    }
+  ],
+  [],
+  [
+    {
+      "comment": "Chiefs dynasty ends in upset defeat.",
+      "market": "Will the Kansas City Chiefs win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1005000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "Comment directly predicts the end of the Chiefs' dynasty and an 'upset defeat', clearly indicating a 'NO' position. The user has a moderate number of shares (Tier 2). The reasoning is specific to the Chiefs' dynasty ending. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.70
+    }
+  ],
+  [],
+  [],
+  [],
+  [],
+  [
+    {
+      "comment": "Chiefs dominate Super Bowl 2026 victory.",
+      "market": "Will the Kansas City Chiefs win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 4,
+      "score_valid": true,
+      "reason": "The comment claims the Chiefs will 'dominate' and 'victory'. However, given the context of other comments and the specific wording 'dominate Super Bowl 2026 victory' which could be interpreted ironically or as a past event not happening in 2026, and the user's moderate shares (Tier 2), it's ambiguous. If interpreted literally, it's YES. If interpreted as a failed prediction or a reference to a past event, it's NO. Given the surrounding comments suggesting negative sentiment towards KC, it's conservatively graded as NO with low confidence due to ambiguity.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.50
+    }
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+    {
+      "comment": "Chargers can win the next 3 game (Giants, Commanders, Dolphins), LAC-Yes go to the moon",
+      "market": "Will the Los Angeles Chargers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 250000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Comment explicitly states a 'YES' position for the Chargers, predicting wins in upcoming games and using 'go to the moon' for bullish sentiment. The user has a very high number of shares (Tier 4). The reasoning is based on projected wins. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.80
+    }
+  ],
+  [],
+  [
+    {
+      "comment": "i can just bet for you and give you 10% of the winnings",
+      "market": "Will the Indianapolis Colts win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 1113229810,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This comment implies a strong belief in the potential for winnings, suggesting a 'YES' position. The user has a massive amount of shares (Tier 5), indicating extreme confidence. The market is inferred as Colts because they were mentioned in a previous comment that this is likely a reply to or related to. The reasoning is implicit in offering to bet on behalf of others for a share of winnings. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.80
+    }
+  ],
+  [],
+  [],
+  [],
+  [],
+  [
+    {
+      "comment": "seahawks are a bit underrated i think",
+      "market": "Will the Seattle Seahawks win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Comment expresses a 'YES' position for the Seahawks by stating they are 'underrated'. The user has a massive amount of shares (Tier 5), indicating strong conviction. The reasoning is that they are undervalued. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.80
+    }
+  ],
+  [],
+  [],
+  [
+    {
+      "comment": "Baltimore !!!",
+      "market": "Will the Baltimore Ravens win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 0,
+      "grade": 3,
+      "score_valid": true,
+      "reason": "Comment is a simple cheer for Baltimore, indicating a 'YES' position. It lacks any reasoning or justification. User has no declared shares and no profile position. Engagement is low. Grade is low due to lack of detail.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.40
+    }
+  ],
+  [
+    {
+      "comment": "Green Bay maybe a little overhyped?",
+      "market": "Will the Green Bay Packers win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 8000000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "Comment expresses doubt about Green Bay being overhyped, implying a 'NO' position for their win. The user has a moderate number of shares (Tier 2). The reasoning is that they are potentially overvalued. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.70
+    }
+  ],
+  [],
+  [
+    {
+      "comment": "..",
+      "market": "Will the Detroit Lions win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 20005079,
+      "grade": 4,
+      "score_valid": true,
+      "reason": "The comment '..' is very ambiguous. However, combined with the user's profile position 'Yes' and a moderate number of shares (Tier 3), it's interpreted as a vague affirmation for the Detroit Lions. The reasoning is absent, and the sentiment is unclear from the text alone. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.50
+    }
+  ],
+  [
+    {
+      "comment": "buffalo finna win dis year go bills. #keepBuffaloCold",
+      "market": "Will the Buffalo Bills win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 5549978479,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "Comment clearly states a 'YES' position for Buffalo Bills with strong conviction ('finna win', 'go bills'). The user has a massive number of shares (Tier 5), indicating extreme confidence. The reasoning is a direct prediction of victory. Engagement is low.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.90
+    }
+  ],
+  [],
+  [],
+  [],
+  [],
+  [
+    {
+      "comment": "The UMA resolution system has a serious flaw. Whales can load up one side of a market, then use their massive token holdings to vote in favour of that side regardless of what actually happened. Since voting power is based on how many tokens you hold, they often control enough to force through whatever outcome benefits them. If you bet against them, you lose. If you go along with it, you\u2019re just helping rig the game. It turns prediction markets from being about who\u2019s right into who has the most money https://finance.yahoo.com/news/polymarket-suffers-uma-governance-attack-101646076.html",
+      "market": "Will the Kansas City Chiefs win Super Bowl 2026?",
+      "position": "NONE",
+      "shares_detected": 0,
+      "grade": null,
+      "score_valid": false,
+      "reason": "This comment discusses issues with the UMA resolution system and market manipulation, but does not express a position on any specific market, including the Chiefs. There are no declared shares related to any market.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.20
+    }
+  ],
+  [
+    {
+      "comment": "I am so sick of the shitty Ravens at the top of the odds. Lamar Jackson is a choke artist. Mahomes vs Purdy for a SB Rematch!!!",
+      "market": "Will the Baltimore Ravens win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 0,
+      "grade": 5,
+      "score_valid": true,
+      "reason": "Comment expresses strong negative sentiment towards the Ravens ('shitty', 'choke artist'), indicating a 'NO' position. The mention of 'Mahomes vs Purdy' suggests a focus on other potential matchups. The reasoning is based on criticism of Lamar Jackson's performance. Engagement is low. The sentiment is clear but lacks share backing.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.65
+    }
+  ],
+  [
+    {
+      "comment": "Eagles b2b",
+      "market": "Will the Philadelphia Eagles win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 0,
+      "grade": 3,
+      "score_valid": true,
+      "reason": "Comment is a short, enthusiastic statement for the Eagles winning, implying 'YES'. It lacks any detailed reasoning. User has no declared shares and no profile position. Engagement is low. Grade is low due to lack of substance.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.40
+    }
+  ],
+  [
+    {
+      "comment": "Washington Redskins",
+      "market": "Will the Washington Commanders win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 0,
+      "grade": 3,
+      "score_valid": true,
+      "reason": "Comment simply states 'Washington Redskins', which is an outdated name for the Washington Commanders. It's interpreted as a 'YES' for the Commanders market due to the team name mention. No reasoning, shares, or profile position. Engagement is low. Grade is low due to lack of clarity and detail.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.40
+    }
+  ],
+  [
+    {
+      "comment": "Lakers",
+      "market": "Will the Los Angeles Lakers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 5549978479,
+      "grade": 3,
+      "score_valid": true,
+      "reason": "The comment 'Lakers' is irrelevant to the Super Bowl markets. However, it is associated with a massive share amount (Tier 5). Since it doesn't apply to any market, the grading is minimal, assigned to a plausible but incorrect market if it were a mistake, but ultimately it is a non-applicable comment to these markets. If forced to assign, it would be YES due to the cheer, but the market is wrong.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.30
+    }
+  ],
+  [],
+  []
+]

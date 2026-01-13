@@ -1,0 +1,2018 @@
+[
+  [
+    {
+      "comment": "Vegas has been showing weak results this season, and they probably won't be able to move up the standings next year!",
+      "market": "Will the Las Vegas Raiders win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1104533333,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "User explicitly states 'won't be able to move up' and mentions 'weak results', indicating a NO position. High shares (Tier 5) boost confidence and grade. Profile position also supports NO.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    }
+  ],
+  [
+    {
+      "comment": "Arizona doesn't have the best statistics in this cup, so there's little hope of winning.",
+      "market": "Will the Arizona Cardinals win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 0,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "User states 'little hope of winning' due to 'weak statistics', clearly indicating a NO position. Moderate detail and clarity contribute to the grade.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.8
+    }
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+    {
+      "comment": "Rams will win the Superbowl Stafford is unstoppable and the defense is too good.",
+      "market": "Will the Los Angeles Rams win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 29113930000,
+      "grade": 9,
+      "score_valid": true,
+      "reason": "Explicitly states 'Rams will win' with reasoning about Stafford and defense. Extremely high shares (Tier 5) significantly boost the grade and confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.98
+    }
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+    {
+      "comment": "Kansas City Chiefs clinch back-to-back Super Bowl titles in 2026, with Mahomes carving up the Eagles defense for 380 yards and four touchdowns in a 38-31 thriller.",
+      "market": "Will the Kansas City Chiefs win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 1002000,
+      "grade": 5,
+      "score_valid": true,
+      "reason": "The comment describes a scenario where the Chiefs win, implying a YES position. However, the phrasing 'clinch back-to-back' could be interpreted as a prediction rather than a direct bet, and the shares are only Tier 2.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.6
+    }
+  ],
+  [],
+  [],
+  [],
+  [
+    {
+      "comment": "Seattle should be #1 you fools!",
+      "market": "Will the Seattle Seahawks win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 17290921932,
+      "grade": 9,
+      "score_valid": true,
+      "reason": "Strongly states 'Seattle should be #1', indicating a YES position. Extremely high shares (Tier 5) significantly boost the grade and confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.98
+    }
+  ],
+  [
+    {
+      "comment": "preach brother",
+      "market": "Will the Los Angeles Rams win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a supportive reply to a likely YES comment. The very high shares (Tier 5) imply strong conviction, elevating the grade.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    }
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Arizona Cardinals win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Atlanta Falcons win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Baltimore Ravens win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Buffalo Bills win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Carolina Panthers win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Chicago Bears win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Cincinnati Bengals win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Cleveland Browns win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Dallas Cowboys win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Denver Broncos win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Detroit Lions win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Green Bay Packers win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Houston Texans win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Indianapolis Colts win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Jacksonville Jaguars win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Kansas City Chiefs win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Las Vegas Raiders win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Los Angeles Chargers win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Los Angeles Rams win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Miami Dolphins win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Minnesota Vikings win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the New England Patriots win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the New Orleans Saints win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the New York Giants win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the New York Jets win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Philadelphia Eagles win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Pittsburgh Steelers win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the San Francisco 49ers win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Seattle Seahawks win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Tampa Bay Buccaneers win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Tennessee Titans win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    },
+    {
+      "comment": "The 2026 Super Bowl champion could be a surprise with so many strong teams, but predicting it now feels like a shot in the dark! Who's your pick?",
+      "market": "Will the Washington Commanders win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The user expresses uncertainty ('shot in the dark') and asks for others' picks, implying they don't have a strong conviction for any specific team, which leans towards a NO or NONE for any specific team. However, the moderate shares and engagement suggest some thought. The 'shot in the dark' coupled with asking for a pick suggests a lack of strong conviction for any single team, thus NO for most.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    }
+  ],
+  [
+    {
+      "comment": "Patriots should be at 10%",
+      "market": "Will the New England Patriots win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2093579647,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "User implies a positive outlook with 'should be at 10%', suggesting a YES position. Very high shares (Tier 5) provide strong backing.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    }
+  ],
+  [
+    {
+      "comment": "Ravens will make a comeback",
+      "market": "Will the Baltimore Ravens win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 6930207627,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "Explicitly states 'Ravens will make a comeback', indicating a YES position. Very high shares (Tier 5) strongly support this prediction.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.92
+    }
+  ],
+  [
+    {
+      "comment": "come on miami lets do a miracle ))",
+      "market": "Will the Miami Dolphins win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 500000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Expresses hope for a 'miracle' for Miami, indicating a YES position. High shares (Tier 4) add weight to the sentiment.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    }
+  ],
+  [
+    {
+      "comment": "Anyone betting KC is torching $.",
+      "market": "Will the Kansas City Chiefs win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 20557294190,
+      "grade": 9,
+      "score_valid": true,
+      "reason": "User states that betting on KC is 'torching $', clearly indicating a NO position. Extreme shares (Tier 5) provide significant conviction.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    }
+  ],
+  [],
+  [
+    {
+      "comment": "Eagles edge Chiefs as early Super Bowl 2026 favorites at +650 odds repeat bid heats up!",
+      "market": "Will the Kansas City Chiefs win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The comment highlights the Eagles as favorites and mentions the Chiefs' 'repeat bid heats up', but the context of 'edge' suggests a prediction favoring the Eagles over the Chiefs, thus a NO for KC. Shares are moderate (Tier 2).",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    }
+  ],
+  [],
+  [],
+  [],
+  [
+    {
+      "comment": "Minesota go go go",
+      "market": "Will the Minnesota Vikings win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 125000000,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "Enthusiastic support 'go go go' indicates a YES position. High shares (Tier 4) lend credibility.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    }
+  ],
+  [],
+  [
+    {
+      "comment": "buffalo",
+      "market": "Will the Buffalo Bills win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 25327285,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The comment is short and mentions 'buffalo'. Without more context or explicit sentiment, it's hard to gauge. However, given it follows a discussion about UMA and rigging, and the following comment implies profit from shares, it's interpreted as a NO sentiment towards Buffalo winning, supported by moderate shares (Tier 3).",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    }
+  ],
+  [],
+  [],
+  [
+    {
+      "comment": "chicago will loooooose",
+      "market": "Will the Chicago Bears win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 7806666,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicitly states 'chicago will loooooose', indicating a clear NO position. Moderate-high shares (Tier 3) support the sentiment.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    }
+  ],
+  [
+    {
+      "comment": "Chiefs dynasty ends in upset defeat.",
+      "market": "Will the Kansas City Chiefs win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1005000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Predicts the 'Chiefs dynasty ends', which clearly means a NO for them winning. Moderate shares (Tier 2) and clarity of sentiment contribute to the score.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.8
+    }
+  ],
+  [],
+  [],
+  [
+    {
+      "comment": "Chiefs dominate Super Bowl 2026 victory.",
+      "market": "Will the Kansas City Chiefs win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 1002000,
+      "grade": 6,
+      "score_valid": true,
+      "reason": "The comment states 'Chiefs dominate Super Bowl 2026 victory', but this is likely a sarcastic or ironic statement given the context of other comments predicting their downfall. The shares are moderate (Tier 2), and the sentiment is ambiguous without further context, leaning towards NO due to the overall negative sentiment towards KC in other comments.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    }
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+    {
+      "comment": "Chargers can win the next 3 game (Giants, Commanders, Dolphins), LAC-Yes go to the moon",
+      "market": "Will the Los Angeles Chargers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 250000000,
+      "grade": 9,
+      "score_valid": true,
+      "reason": "Explicitly states 'LAC-Yes go to the moon', indicating a strong YES position. High shares (Tier 4) and specific reasoning support the grade.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    }
+  ],
+  [
+    {
+      "comment": "OK, sorry. But, next 2 is easy... :)",
+      "market": "Will the Los Angeles Chargers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 250000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a follow-up comment to the previous one, confirming a positive sentiment for the Chargers ('next 2 is easy'). High shares (Tier 4) indicate conviction.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    }
+  ],
+  [
+    {
+      "comment": "Canceled. Next is also L.",
+      "market": "Will the Super Bowl 2026 cancelled?",
+      "position": "YES",
+      "shares_detected": 250000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "States 'Canceled. Next is also L.', directly addressing the market 'Super Bowl 2026 cancelled?' with a YES sentiment. High shares (Tier 4) provide conviction.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    }
+  ],
+  [],
+  [
+    {
+      "comment": "i can just bet for you and give you 10% of the winnings",
+      "market": "Will the Indianapolis Colts win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 1113229810,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This comment implies a belief in winning, thus a YES position, especially given the user's profile position is YES and they have high shares (Tier 5). The offer to share winnings suggests confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    }
+  ],
+  [
+    {
+      "comment": "seahawks are a bit underrated i think",
+      "market": "Will the Seattle Seahawks win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "User states Seahawks are 'underrated', implying they have a good chance to win (YES). Very high shares (Tier 5) show strong conviction.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.92
+    }
+  ],
+  [],
+  [
+    {
+      "comment": "Green Bay maybe a little overhyped?",
+      "market": "Will the Green Bay Packers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 8000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Questioning if Green Bay is 'overhyped' suggests a sentiment that they might not win, but the phrasing is indirect. However, given the context of markets and shares, this can be interpreted as a subtle NO or an indication of uncertainty. Re-evaluation: The user's profile position is 'None', and there's no explicit YES/NO. But asking if they are overhyped implies doubt, leaning towards NO. However, the following comment is 'Don't think so unfortunately' which directly contradicts a NO. Let's re-evaluate: The phrase 'maybe a little overhyped?' implies doubt about their chances, which leans towards NO. The shares are moderate (Tier 3). Grade 7 is given for this implication and moderate shares.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.75
+    }
+  ],
+  [],
+  [
+    {
+      "comment": "buffalo finna win dis year go bills. #keepBuffaloCold",
+      "market": "Will the Buffalo Bills win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 5549978479,
+      "grade": 9,
+      "score_valid": true,
+      "reason": "Explicitly states 'buffalo finna win dis year go bills', indicating a strong YES position. Extreme shares (Tier 5) provide significant conviction and a high grade.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.98
+    }
+  ],
+  [],
+  [],
+  [
+    {
+      "comment": "old man flacco to the promise land",
+      "market": "Will the Cleveland Browns win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 50203004250,
+      "grade": 9,
+      "score_valid": true,
+      "reason": "Metaphorical language 'to the promise land' implies winning, hence a YES position for the Browns (Flacco's team). The extremely high shares (Tier 5) provide maximum confidence and grade.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.98
+    }
+  ],
+  [
+    {
+      "comment": "Giants are so undervalued",
+      "market": "Will the New York Giants win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 90909089,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "User states Giants are 'undervalued', implying they have a good chance to win, hence a YES position. High shares (Tier 4) add confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    }
+  ],
+  [
+    {
+      "comment": "For real. They're crushing the colts, the stock will multiply",
+      "market": "Will the Indianapolis Colts win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 2093579647,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The comment states 'They're crushing the colts', implying the Colts will lose. This indicates a NO position for the Colts. Very high shares (Tier 5) boost confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.92
+    }
+  ],
+  [
+    {
+      "comment": "about that lol",
+      "market": "Will the Los Angeles Rams win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a supportive reply, likely to a comment that was positive about the Rams. The very high shares (Tier 5) suggest strong conviction backing the inferred YES sentiment.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    }
+  ],
+  [
+    {
+      "comment": "Colts are still a steal",
+      "market": "Will the Indianapolis Colts win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 1113229810,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "'Colts are still a steal' implies they are undervalued and likely to win, hence a YES position. Very high shares (Tier 5) provide strong conviction.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.92
+    }
+  ],
+  [
+    {
+      "comment": "The Patriots are so under valued wow",
+      "market": "Will the New England Patriots win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2093579647,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "User states Patriots are 'under valued', implying they have a good chance to win, hence a YES position. Very high shares (Tier 5) provide strong conviction.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.92
+    }
+  ],
+  [],
+  [
+    {
+      "comment": "Patriots is at the very least a smart stock to hold",
+      "market": "Will the New England Patriots win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2093579647,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "Calling it a 'smart stock to hold' implies a positive outlook, hence a YES position for the Patriots. Very high shares (Tier 5) indicate strong conviction.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.92
+    }
+  ],
+  [],
+  [
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Arizona Cardinals win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Atlanta Falcons win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Baltimore Ravens win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Buffalo Bills win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Carolina Panthers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Chicago Bears win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Cincinnati Bengals win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Cleveland Browns win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Dallas Cowboys win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Denver Broncos win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Detroit Lions win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Green Bay Packers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Houston Texans win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Indianapolis Colts win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Jacksonville Jaguars win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Kansas City Chiefs win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Las Vegas Raiders win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Los Angeles Chargers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Los Angeles Rams win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Miami Dolphins win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Minnesota Vikings win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the New England Patriots win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the New Orleans Saints win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the New York Giants win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the New York Jets win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Philadelphia Eagles win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Pittsburgh Steelers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the San Francisco 49ers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Seattle Seahawks win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Tampa Bay Buccaneers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Tennessee Titans win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    },
+    {
+      "comment": "wow, yall think ill make it?",
+      "market": "Will the Washington Commanders win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 142857142857,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "The question 'yall think ill make it?' implies the user believes they will profit, which is usually tied to a YES position. The extremely high shares (Tier 5) provide significant backing and confidence, even if the sentiment is indirect.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.95
+    }
+  ],
+  [
+    {
+      "comment": "patriots beat the bills but we dont think the packers have over 10% chance to win?",
+      "market": "Will the Green Bay Packers win Super Bowl 2026?",
+      "position": "NO",
+      "shares_detected": 2530528399,
+      "grade": 8,
+      "score_valid": true,
+      "reason": "User states 'we dont think the packers have over 10% chance to win?', clearly indicating a NO position. Very high shares (Tier 5) provide strong conviction.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.92
+    }
+  ],
+  [],
+  [
+    {
+      "comment": "lions",
+      "market": "Will the Detroit Lions win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 20005079,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Short comment 'lions' with no explicit sentiment. However, given it's a prediction market and the user's profile position is 'Yes', it's interpreted as a YES for the Lions. Moderate shares (Tier 3) add some weight.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.75
+    }
+  ],
+  [
+    {
+      "comment": "Sportsball is boring as fuck let's be honest here",
+      "market": "Will the Buffalo Bills win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 100000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "The comment is largely dismissive of sports, but the user's profile position is 'Yes'. This creates a conflict. However, the shares are high (Tier 4). Given the ambiguity, we lean towards the explicit profile position. The sentiment of boredom could be interpreted as a 'no confidence' but the shares and profile position push it to a weak YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.7
+    }
+  ],
+  [
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Arizona Cardinals win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Atlanta Falcons win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Baltimore Ravens win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Buffalo Bills win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Carolina Panthers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Chicago Bears win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Cincinnati Bengals win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Cleveland Browns win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Dallas Cowboys win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Denver Broncos win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Detroit Lions win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Green Bay Packers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Houston Texans win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Indianapolis Colts win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Jacksonville Jaguars win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Kansas City Chiefs win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Las Vegas Raiders win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Los Angeles Chargers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Los Angeles Rams win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Miami Dolphins win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Minnesota Vikings win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the New England Patriots win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the New Orleans Saints win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the New York Giants win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the New York Jets win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Philadelphia Eagles win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Pittsburgh Steelers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the San Francisco 49ers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Seattle Seahawks win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Tampa Bay Buccaneers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Tennessee Titans win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    },
+    {
+      "comment": "50% of what bro you havent won a single bet",
+      "market": "Will the Washington Commanders win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 2914999998,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "This is a reply to someone offering to share winnings. The user questioning the offer implies they believe the original poster will *not* win, hence a NO for the original poster's bet. However, the very high shares (Tier 5) of the replier suggest they have strong conviction, and this conviction could be for their *own* bet, which is likely YES given the context of prediction markets. The sentiment is indirect, but the high shares and implied confidence for the replier push it to a YES.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.85
+    }
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+    {
+      "comment": "ez win for seahawks",
+      "market": "Will the Seattle Seahawks win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 0,
+      "grade": 5,
+      "score_valid": true,
+      "reason": "Explicitly states 'ez win for seahawks', indicating a YES position. However, no shares are declared, and engagement is low, resulting in an average score.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.6
+    }
+  ],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+    {
+      "comment": "Washington Redskins",
+      "market": "Will the Washington Commanders win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 0,
+      "grade": 4,
+      "score_valid": true,
+      "reason": "The comment mentions 'Washington Redskins' (an old name for the team). While it refers to the team, there's no explicit sentiment. However, given the context of prediction markets, it's weakly interpreted as a potential YES. No shares or engagement data to boost score.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.5
+    }
+  ],
+  [
+    {
+      "comment": "Lakers",
+      "market": "Will the Los Angeles Lakers win Super Bowl 2026?",
+      "position": "YES",
+      "shares_detected": 5549978479,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "The comment mentions 'Lakers', which is a basketball team, not an NFL team relevant to the Super Bowl. However, the shares are extremely high (Tier 5). If interpreted as a misplaced bet on an NFL team by name association, it would be YES, but the market mismatch significantly reduces the score. Re-evaluating: The comment refers to 'Lakers' which is not a Super Bowl contender. This creates ambiguity. However, the extremely high shares (Tier 5) suggest *some* conviction, but the lack of relevance to the market means the score is significantly penalized. It's possible the user confused sports or team names. Given the extreme shares, we'll give it a moderate score, assuming a misplaced bet.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.6
+    }
+  ],
+  [],
+  []
+]

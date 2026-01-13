@@ -1,0 +1,842 @@
+[
+  [],
+  [
+    {
+      "comment": "scam",
+      "market": "Will Stephen A. Smith win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Gretchen Whitmer win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Oprah Winfrey win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person P win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person S win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person AB win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person BE win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person BJ win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person CB win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person CM win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will another person win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Andy Beshear win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person N win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person T win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person AP win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person BZ win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person CE win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Pete Buttigieg win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Gina Raimondo win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person U win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person AQ win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person BV win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person CF win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Raphael Warnock win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Barack Obama win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will George Clooney win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person AL win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person BH win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person BO win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Corey Booker win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Jon Stewart win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person Z win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person AK win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person BP win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Tim Walz win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Bernie Sanders win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person AX win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person BR win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Mark Kelly win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Liz Cheney win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Beto O\u2019Rourke win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person AD win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person AO win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person CD win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person CO win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Michelle Obama win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Zohran Mamdani win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Andrew Yang win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person AC win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person CN win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Rahm Emanuel win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will John Fetterman win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Kim Kardashian win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person L win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person AE win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person BX win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Person CP win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence": 0.9
+    },
+    {
+      "comment": "scam",
+      "market": "Will Jared Polis win the 2028 Democratic presidential nomination?",
+      "position": "NO",
+      "shares_detected": 2000000000,
+      "grade": 7,
+      "score_valid": true,
+      "reason": "Explicit negative sentiment ('scam') combined with very high shares indicates strong negative confidence.",
+      "engagement": {
+        "likes": 0,
+        "replies": 0
+      },
+      "confidence":
